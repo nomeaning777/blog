@@ -224,7 +224,10 @@ ${mdString.parent}`;
 		feed.addItem({
 			title: post.title,
 			description: removeMarkdown((post.content || "").substring(0, 500)),
-			link: `${SITE_URL}/posts/${post.slug}`,
+			link: `${SITE_URL}/post/${post.slug}`,
+			// guid is emitted with isPermaLink="false" and only identifies the item.
+			// Keep the old "/posts/" form so feed readers do not treat existing
+			// posts as new ones.
 			id: `${SITE_URL}/posts/${post.slug}`,
 			date: parseISO(post.date),
 		});
