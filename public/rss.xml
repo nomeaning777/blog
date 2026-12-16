@@ -2,18 +2,37 @@
 <rss version="2.0">
     <channel>
         <title>nomeaning blog</title>
-        <link>https://blog.hoge.cc</link>
-        <description>undefined</description>
-        <lastBuildDate>Sun, 18 Jan 2026 11:25:44 GMT</lastBuildDate>
+        <link>https://blog.hoge.cc/</link>
+        <description></description>
+        <lastBuildDate>Wed, 16 Dec 2026 14:53:14 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
         <copyright>Copyright (c) 2024 nomeaning</copyright>
         <item>
+            <title><![CDATA[whywaita Advent Calendar 20226 Day 16]]></title>
+            <link>https://blog.hoge.cc/posts/whywaita-advent-calendar-2026-day-16</link>
+            <guid isPermaLink="false">https://blog.hoge.cc/posts/whywaita-advent-calendar-2026-day-16</guid>
+            <pubDate>Tue, 15 Dec 2026 16:00:00 GMT</pubDate>
+            <description><![CDATA[
+この記事はwhywaitaアドベントカレンダーの16日目の記事です。今年whywaitaと一緒にした活動ということでISUCON 2026の作問について書きます。
+
+
+今年の10月末に開催された ISUCON 2026 について 第n西東京市 のメンバーとして作問をしました。問題の話というよりはここでは思い出や思ったことを書いていきます。
+
+作問することになった切っ掛け
+
+
+ISUCONには優勝したチームが作問するという文化があります。第n西東京市は ISUCON8で優勝したのですが、メンバーが多忙であったりまだ競技側として参加したいという気持ちなどから、チームとして作問には参加していませんでした。(whywaitaがISUCON10のインフラ提供をしたりはありました。流石。)
+
+
+2025年5月頃に941さんから話をもらった時に、11月にICC Tokyo 2025 がありicchyとわたしがその運営なのでそれ以降ならコミットできそうだし、やろうという話になったのがきっかけで作問をするこ]]></description>
+        </item>
+        <item>
             <title><![CDATA[SWIMMER OSINT CTF Writeup]]></title>
             <link>https://blog.hoge.cc/posts/swimmer-osint-ctf-2026-writeup</link>
             <guid isPermaLink="false">https://blog.hoge.cc/posts/swimmer-osint-ctf-2026-writeup</guid>
-            <pubDate>Sun, 18 Jan 2026 00:00:00 GMT</pubDate>
+            <pubDate>Sat, 17 Jan 2026 16:00:00 GMT</pubDate>
             <description><![CDATA[
 初心者向けのOSINT CTFであるSUMMER OSINT CTFにチームHSF(ソロ)で参加しました。全問解くことができましたが、時間がかかり最終61位でした。
 
@@ -43,7 +62,7 @@ Google画像検索でこの画像が乗っている記事を見つけ、その�
             <title><![CDATA[痔瘻の手術を受けた]]></title>
             <link>https://blog.hoge.cc/posts/2025-surgical-operation-for-ji</link>
             <guid isPermaLink="false">https://blog.hoge.cc/posts/2025-surgical-operation-for-ji</guid>
-            <pubDate>Fri, 31 Oct 2025 00:00:00 GMT</pubDate>
+            <pubDate>Thu, 30 Oct 2025 16:00:00 GMT</pubDate>
             <description><![CDATA[
 2025年7月頃から肛門周囲膿瘍およびそこから発生した痔瘻に悩まされ、手術を受けた。その経緯を記録しておく。
 

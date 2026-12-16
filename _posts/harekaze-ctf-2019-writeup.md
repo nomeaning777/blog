@@ -172,7 +172,7 @@ b = (pow(Cy, 2, n) - pow(Cx, 3,n)) % p
 
 EC = EllipticCurve(Zmod(p), [0, b])
 pt = (EC([Cx,Cy])) * (Mod(e, EC.order())^-1).lift()
-print long_to_bytes(pt[1]) + long_to_bytes(pt[0]) 
+print long_to_bytes(pt[1]) + long_to_bytes(pt[0])
 ```
 
 

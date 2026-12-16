@@ -55,7 +55,6 @@ PHP の IDAT の zlib ストリームを展開したところ、ファイルサ�
 
 
 ```ruby
-
 # coding: ASCII-8BIT
 outputs = File.binread('output')
 require 'zlib'
