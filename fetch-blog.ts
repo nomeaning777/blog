@@ -224,7 +224,10 @@ ${mdString.parent}`;
 		feed.addItem({
 			title: post.title,
 			description: removeMarkdown((post.content || "").substring(0, 500)),
-			link: `${SITE_URL}/posts/${post.slug}`,
+			link: `${SITE_URL}/post/${post.slug}`,
+			// The guid only identifies the item (isPermaLink="false") and is not
+			// used as a link. Keep its "/posts/" path unchanged: feed readers
+			// would show already-published posts as new if the guid changed.
 			id: `${SITE_URL}/posts/${post.slug}`,
 			date: parseISO(post.date),
 		});
