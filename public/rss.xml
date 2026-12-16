@@ -4,14 +4,14 @@
         <title>nomeaning blog</title>
         <link>https://blog.hoge.cc</link>
         <description>undefined</description>
-        <lastBuildDate>Sun, 18 Jan 2026 11:25:44 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 16 Dec 2026 14:21:59 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
         <copyright>Copyright (c) 2024 nomeaning</copyright>
         <item>
             <title><![CDATA[SWIMMER OSINT CTF Writeup]]></title>
-            <link>https://blog.hoge.cc/posts/swimmer-osint-ctf-2026-writeup</link>
+            <link>https://blog.hoge.cc/post/swimmer-osint-ctf-2026-writeup</link>
             <guid isPermaLink="false">https://blog.hoge.cc/posts/swimmer-osint-ctf-2026-writeup</guid>
             <pubDate>Sun, 18 Jan 2026 00:00:00 GMT</pubDate>
             <description><![CDATA[
@@ -41,7 +41,7 @@ Google画像検索でこの画像が乗っている記事を見つけ、その�
         </item>
         <item>
             <title><![CDATA[痔瘻の手術を受けた]]></title>
-            <link>https://blog.hoge.cc/posts/2025-surgical-operation-for-ji</link>
+            <link>https://blog.hoge.cc/post/2025-surgical-operation-for-ji</link>
             <guid isPermaLink="false">https://blog.hoge.cc/posts/2025-surgical-operation-for-ji</guid>
             <pubDate>Fri, 31 Oct 2025 00:00:00 GMT</pubDate>
             <description><![CDATA[
@@ -68,7 +68,7 @@ Google画像検索でこの画像が乗っている記事を見つけ、その�
         </item>
         <item>
             <title><![CDATA[XigmaNASにtailscaledをインストールする方法]]></title>
-            <link>https://blog.hoge.cc/posts/xigmanas-tailscale</link>
+            <link>https://blog.hoge.cc/post/xigmanas-tailscale</link>
             <guid isPermaLink="false">https://blog.hoge.cc/posts/xigmanas-tailscale</guid>
             <pubDate>Mon, 19 May 2025 09:53:00 GMT</pubDate>
             <description><![CDATA[
@@ -99,7 +99,7 @@ pkg fetch tailscale
         </item>
         <item>
             <title><![CDATA[HMDでの作業環境を作ったら意外と良い感じだった話]]></title>
-            <link>https://blog.hoge.cc/posts/workspace-on-hmd</link>
+            <link>https://blog.hoge.cc/post/workspace-on-hmd</link>
             <guid isPermaLink="false">https://blog.hoge.cc/posts/workspace-on-hmd</guid>
             <pubDate>Sun, 15 Dec 2024 10:21:00 GMT</pubDate>
             <description><![CDATA[
@@ -118,7 +118,7 @@ HMDの最大の特徴は、仮想空間内に複数の大型ディスプレイ�
         </item>
         <item>
             <title><![CDATA[ISUCON 14 参加記]]></title>
-            <link>https://blog.hoge.cc/posts/isucon-14</link>
+            <link>https://blog.hoge.cc/post/isucon-14</link>
             <guid isPermaLink="false">https://blog.hoge.cc/posts/isucon-14</guid>
             <pubDate>Sat, 14 Dec 2024 01:21:00 GMT</pubDate>
             <description><![CDATA[
@@ -139,7 +139,7 @@ image.png
         </item>
         <item>
             <title><![CDATA[HITCON CTF 2024 Quals Writeup]]></title>
-            <link>https://blog.hoge.cc/posts/hitcon-ctf-2024-quals</link>
+            <link>https://blog.hoge.cc/post/hitcon-ctf-2024-quals</link>
             <guid isPermaLink="false">https://blog.hoge.cc/posts/hitcon-ctf-2024-quals</guid>
             <pubDate>Tue, 16 Jul 2024 11:53:00 GMT</pubDate>
             <description><![CDATA[
@@ -158,7 +158,7 @@ It uses Python's [tarfile](https://docs.python.org/3/library/tar]]></description
         </item>
         <item>
             <title><![CDATA[Midnight Sun CTF 2024 Finals]]></title>
-            <link>https://blog.hoge.cc/posts/midnight-sun-ctf-2024-finals</link>
+            <link>https://blog.hoge.cc/post/midnight-sun-ctf-2024-finals</link>
             <guid isPermaLink="false">https://blog.hoge.cc/posts/midnight-sun-ctf-2024-finals</guid>
             <pubDate>Thu, 20 Jun 2024 19:15:00 GMT</pubDate>
             <description><![CDATA[
@@ -173,7 +173,7 @@ It was a program that repeatedly performed multiplication and exponentiation of 
         </item>
         <item>
             <title><![CDATA[zer0pts CTF Writeup]]></title>
-            <link>https://blog.hoge.cc/posts/zer0pts-ctf-writeup</link>
+            <link>https://blog.hoge.cc/post/zer0pts-ctf-writeup</link>
             <guid isPermaLink="false">https://blog.hoge.cc/posts/zer0pts-ctf-writeup</guid>
             <pubDate>Mon, 09 Mar 2020 13:55:00 GMT</pubDate>
             <description><![CDATA[
@@ -197,7 +197,7 @@ irb(main):001:0> [File.read('chall.txt').lines.map{|a|a.to_i%2}.join.reverse.to_
         </item>
         <item>
             <title><![CDATA[SECCON CTF 2019 Quals Writeup]]></title>
-            <link>https://blog.hoge.cc/posts/seccon-ctf-2019-quals-writeup</link>
+            <link>https://blog.hoge.cc/post/seccon-ctf-2019-quals-writeup</link>
             <guid isPermaLink="false">https://blog.hoge.cc/posts/seccon-ctf-2019-quals-writeup</guid>
             <pubDate>Mon, 21 Oct 2019 12:44:00 GMT</pubDate>
             <description><![CDATA[
@@ -233,7 +233,7 @@ https://gist.github.com/nomeaning777/99a24af4ed90355ba7cf567278f6b8f9
         </item>
         <item>
             <title><![CDATA[Google Capture The Flag 2019 (Quals) Writeup]]></title>
-            <link>https://blog.hoge.cc/posts/google-ctf-2019-quals-writeup</link>
+            <link>https://blog.hoge.cc/post/google-ctf-2019-quals-writeup</link>
             <guid isPermaLink="false">https://blog.hoge.cc/posts/google-ctf-2019-quals-writeup</guid>
             <pubDate>Wed, 26 Jun 2019 20:31:00 GMT</pubDate>
             <description><![CDATA[
@@ -255,7 +255,7 @@ def mesure(rx_qubits, basis)
         </item>
         <item>
             <title><![CDATA[BCTF 2019 Writeup]]></title>
-            <link>https://blog.hoge.cc/posts/bctf2019-writeup</link>
+            <link>https://blog.hoge.cc/post/bctf2019-writeup</link>
             <guid isPermaLink="false">https://blog.hoge.cc/posts/bctf2019-writeup</guid>
             <pubDate>Fri, 07 Jun 2019 13:46:00 GMT</pubDate>
             <description><![CDATA[
@@ -289,7 +289,7 @@ r1 の復元
         </item>
         <item>
             <title><![CDATA[SECCON Beginners CTF 2019 Writeup]]></title>
-            <link>https://blog.hoge.cc/posts/seccon-beginers-ctf-2019-writeup</link>
+            <link>https://blog.hoge.cc/post/seccon-beginers-ctf-2019-writeup</link>
             <guid isPermaLink="false">https://blog.hoge.cc/posts/seccon-beginers-ctf-2019-writeup</guid>
             <pubDate>Sun, 26 May 2019 13:47:00 GMT</pubDate>
             <description><![CDATA[
@@ -319,7 +319,7 @@ $ echo -n BAh]]></description>
         </item>
         <item>
             <title><![CDATA[Harekaze CTF 2019 Writeup]]></title>
-            <link>https://blog.hoge.cc/posts/harekaze-ctf-2019-writeup</link>
+            <link>https://blog.hoge.cc/post/harekaze-ctf-2019-writeup</link>
             <guid isPermaLink="false">https://blog.hoge.cc/posts/harekaze-ctf-2019-writeup</guid>
             <pubDate>Thu, 23 May 2019 10:37:00 GMT</pubDate>
             <description><![CDATA[
@@ -347,7 +347,7 @@ M = ]]></description>
         </item>
         <item>
             <title><![CDATA[ISUCON8 本戦 参加記録]]></title>
-            <link>https://blog.hoge.cc/posts/isucon-2018</link>
+            <link>https://blog.hoge.cc/post/isucon-2018</link>
             <guid isPermaLink="false">https://blog.hoge.cc/posts/isucon-2018</guid>
             <pubDate>Sat, 03 Nov 2018 23:01:00 GMT</pubDate>
             <description><![CDATA[
