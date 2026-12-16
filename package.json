@@ -14,7 +14,7 @@
 		"@notionhq/client": "^2.3.0",
 		"classnames": "^2.5.1",
 		"clsx": "^2.1.1",
-		"date-fns": "^3.6.0",
+		"date-fns": "^4.4.0",
 		"feed": "^5.2.1",
 		"github-markdown-css": "^5.9.0",
 		"global-agent": "^3.0.0",
