@@ -11,48 +11,53 @@
 		"lint:fix": "biome lint --fix"
 	},
 	"dependencies": {
-		"@notionhq/client": "^2.2.15",
+		"@notionhq/client": "^2.3.0",
 		"classnames": "^2.5.1",
 		"clsx": "^2.1.1",
 		"date-fns": "^3.6.0",
-		"feed": "^5.1.0",
-		"github-markdown-css": "^5.6.1",
+		"feed": "^5.2.1",
+		"github-markdown-css": "^5.9.0",
 		"global-agent": "^3.0.0",
 		"gray-matter": "^4.0.3",
-		"highlight.js": "^11.10.0",
-		"katex": "^0.16.11",
-		"mermaid": "^10.9.1",
+		"highlight.js": "^11.13.0",
+		"katex": "^0.16.47",
+		"mermaid": "^10.9.8",
 		"next": "15.5.6",
-		"notion-to-md": "^3.1.1",
+		"notion-to-md": "^3.1.10",
 		"react": "^18.3.1",
 		"react-dom": "^18.3.1",
-		"rehype-highlight": "^7.0.0",
-		"rehype-katex": "^7.0.0",
+		"rehype-highlight": "^7.0.2",
+		"rehype-katex": "^7.0.1",
 		"rehype-raw": "^7.0.0",
 		"rehype-react": "^8.0.0",
-		"rehype-stringify": "^10.0.0",
+		"rehype-stringify": "^10.0.1",
 		"remark": "^15.0.1",
-		"remark-gfm": "^4.0.0",
+		"remark-gfm": "^4.0.1",
 		"remark-html": "^16.0.1",
 		"remark-math": "^6.0.0",
 		"remark-parse": "^11.0.0",
-		"remark-rehype": "^11.1.0",
-		"remove-markdown": "^0.6.2",
+		"remark-rehype": "^11.1.2",
+		"remove-markdown": "^0.6.4",
 		"ts-node": "^10.9.2",
 		"unified": "^11.0.5",
-		"yaml": "^2.4.5"
+		"yaml": "^2.9.1"
 	},
 	"devDependencies": {
-		"@biomejs/biome": "^1.8.3",
+		"@biomejs/biome": "^1.9.4",
 		"@types/global-agent": "^3.0.0",
-		"@types/node": "^22.0.0",
-		"@types/react": "^18.3.3",
-		"@types/react-dom": "^18.3.0",
-		"@vercel/ncc": "^0.38.3",
-		"autoprefixer": "^10.4.19",
-		"postcss": "^8.4.39",
-		"tailwindcss": "^3.4.4",
-		"typescript": "^5.5.3"
+		"@types/node": "^22.20.8",
+		"@types/react": "^18.3.33",
+		"@types/react-dom": "^18.3.7",
+		"@vercel/ncc": "^0.38.4",
+		"autoprefixer": "^10.7.1",
+		"postcss": "^8.5.35",
+		"tailwindcss": "^3.4.19",
+		"typescript": "^5.9.3"
 	},
-	"packageManager": "pnpm@9.5.0"
+	"packageManager": "pnpm@9.5.0",
+	"pnpm": {
+		"overrides": {
+			"lowlight>highlight.js": "$highlight.js"
+		}
+	}
 }
