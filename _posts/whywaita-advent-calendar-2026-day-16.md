@@ -1,7 +1,7 @@
 ---
 date: 2026-12-16
 slug: whywaita-advent-calendar-2026-day-16
-title: whywaita Advent Calendar 20226 Day 16
+title: whywaita Advent Calendar 2026 Day 16
 
 ---
 
