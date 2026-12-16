@@ -15,7 +15,7 @@
 		"date-fns": "^4.4.0",
 		"feed": "^6.0.0",
 		"github-markdown-css": "^5.9.0",
-		"global-agent": "^3.0.0",
+		"global-agent": "^4.1.10",
 		"gray-matter": "^4.0.3",
 		"highlight.js": "^11.13.0",
 		"katex": "^0.16.47",
@@ -39,7 +39,6 @@
 	"devDependencies": {
 		"@biomejs/biome": "^2.6.11",
 		"@tailwindcss/postcss": "^4.3.5",
-		"@types/global-agent": "^3.0.0",
 		"@types/node": "^22.20.8",
 		"@types/react": "^19.3.4",
 		"@types/react-dom": "^19.3.0",
