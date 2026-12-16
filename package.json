@@ -47,7 +47,7 @@
 		"tailwindcss": "^4.3.5",
 		"typescript": "^6.0.3"
 	},
-	"packageManager": "pnpm@9.5.0",
+	"packageManager": "pnpm@10.34.10",
 	"pnpm": {
 		"overrides": {
 			"lowlight>highlight.js": "$highlight.js"
