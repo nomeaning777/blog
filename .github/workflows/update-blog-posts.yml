@@ -8,13 +8,13 @@ on:
 
 jobs:
   update-posts:
-    runs-on: ubuntu-22.04
+    runs-on: ubuntu-24.04
     permissions:
       contents: write
       pull-requests: write
 
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
       - name: Check for existing PR
         id: check_existing_pr
@@ -33,7 +33,7 @@ jobs:
             echo "Found existing open PR on branch: $EXISTING_BRANCH"
           fi
 
-      - uses: jdx/mise-action@eb2f5cb41b0a8175dad2f797e3daca6fe7795a19 # v2.4.2
+      - uses: jdx/mise-action@409a78585f16b1cb5a75497118d8054c35839b01 # v5.6.2
         if: steps.check_existing_pr.outputs.should_continue == 'true'
         with:
           install: true
