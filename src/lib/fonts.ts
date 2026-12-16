@@ -1,4 +1,4 @@
-import { BIZ_UDPGothic, BIZ_UDGothic, Inter } from "next/font/google";
+import { BIZ_UDPGothic, Inter } from "next/font/google";
 
 export const inter = Inter({ subsets: ["latin"] });
 export const bizUdpGothic = BIZ_UDPGothic({

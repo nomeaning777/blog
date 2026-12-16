@@ -5,7 +5,9 @@ export interface TwitterWidget {
 
 export const TwitterWidgetContext = createContext<TwitterWidget | null>(null);
 
-export function useTwitterWidget(elementRef?: React.RefObject<HTMLElement>) {
+export function useTwitterWidget(
+	elementRef?: React.RefObject<HTMLElement | null>,
+) {
 	const widget = useContext(TwitterWidgetContext);
 	useEffect(() => {
 		if (widget) {
