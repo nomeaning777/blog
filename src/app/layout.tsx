@@ -1,7 +1,5 @@
 import Footer from "@/app/_components/footer";
 import type { Metadata } from "next";
-import { Inter, BIZ_UDPGothic } from "next/font/google";
-import clsx from "clsx";
 import "katex/dist/katex.css";
 import "highlight.js/styles/default.css";
 import "github-markdown-css/github-markdown-light.css";
@@ -9,7 +7,6 @@ import "github-markdown-css/github-markdown-light.css";
 import "./globals.css";
 import Header from "./_components/header";
 import { bizUdpGothic, inter } from "@/lib/fonts";
-import Script from "next/script";
 import { TwitterWidgetProvider } from "./_components/twitter-widget-provider";
 
 export const metadata: Metadata = {
